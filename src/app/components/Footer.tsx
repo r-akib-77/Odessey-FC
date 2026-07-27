@@ -152,7 +152,7 @@ const isGirlsPage = pathname.startsWith("/squad-hub/girls");
           <div className="flex gap-4 mt-1">
             {/* Facebook */}
             <a
-              href="https://www.facebook.com/share/17XSDWp6ZW/?mibextid=wwXIfr"
+              href="https://www.facebook.com/profile.php?id=61592484153838"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Facebook"
