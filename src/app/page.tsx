@@ -159,8 +159,8 @@ export default function HomePage() {
             variants={headlineVariants}
             className="font-extrabold italic text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tighter uppercase mb-4 leading-[0.9] sm:leading-none bg-gradient-to-r from-[#E9C349] via-[#FFF9D2] to-[#E9C349] text-transparent bg-clip-text drop-shadow-2xl bg-[length:200%_auto] pr-4 pb-2"
             animate={{ backgroundPosition: ["200% center", "-200% center"] }}
-            transition={{ 
-              repeat: Infinity, 
+            transition={{
+              repeat: Infinity,
               duration: 8, // Slower animation for less CPU usage
               ease: "linear",
               // Disable on mobile/reduced motion if needed, but slowing it down helps

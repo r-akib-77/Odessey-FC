@@ -13,6 +13,7 @@ import {
   CheckCircle,
   Lock,
 } from "lucide-react";
+import AudioPlayer from "../audio/AudioPlayer";
 
 // ==========================================
 // ANIMATION VARIANTS
@@ -340,6 +341,7 @@ export default function MatchHub() {
             )}
           </motion.div>
         </div>
+        <AudioPlayer src="/audio/mbappe.mp3" loop volume={0.3} />
       </div>
     </main>
   );

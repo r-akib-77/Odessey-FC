@@ -23,7 +23,7 @@ const MANAGEMENT_MEMBERS = [
     image: "/manager4.jpeg",
     bio: "Commanding the team directly from the pitch while masterminding our scouting network. He uncovers top talent across the region to ensure Odyssey FC builds a relentless, championship-ready squad.",
   },
- 
+
   {
     id: 3,
     name: "Rakibul Hasan",

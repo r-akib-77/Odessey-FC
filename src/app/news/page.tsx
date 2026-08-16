@@ -4,7 +4,15 @@ import { useState, useEffect } from "react";
 import { motion, Variants } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { Calendar, ArrowUpRight, Trophy, Award, Newspaper, Loader2 } from "lucide-react";
+import {
+  Calendar,
+  ArrowUpRight,
+  Trophy,
+  Award,
+  Newspaper,
+  Loader2,
+} from "lucide-react";
+import AudioPlayer from "../audio/AudioPlayer";
 
 // Convert standard Next.js Link into a motion-enabled component
 const MotionLink = motion(Link);
@@ -70,8 +78,8 @@ export default function NewsHub() {
   if (isLoading) {
     return (
       <main className="min-h-screen w-full text-white flex flex-col items-center justify-center gap-4 relative">
-      {/* Fixed Background Image for all devices */}
-      <div className="fixed inset-0 -z-10 bg-[linear-gradient(to_bottom,rgba(0,0,0,0.88),rgba(0,0,0,0.98)),url('/backgroundPicHero.png')] bg-cover bg-center bg-no-repeat" />
+        {/* Fixed Background Image for all devices */}
+        <div className="fixed inset-0 -z-10 bg-[linear-gradient(to_bottom,rgba(0,0,0,0.88),rgba(0,0,0,0.98)),url('/backgroundPicHero.png')] bg-cover bg-center bg-no-repeat" />
         <Loader2 className="w-10 h-10 animate-spin text-[#E9C349]" />
         <span className="text-xs font-black uppercase tracking-[0.2em] text-gray-500">
           Loading Media Hub...
@@ -263,6 +271,7 @@ export default function NewsHub() {
           </motion.div>
         )}
       </div>
+      <AudioPlayer src="/audio/mbappe.mp3" loop volume={0.3} />
     </main>
   );
 }

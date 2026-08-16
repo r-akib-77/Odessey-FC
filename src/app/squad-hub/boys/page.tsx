@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { motion, AnimatePresence, Variants } from "framer-motion";
 import Image from "next/image";
 import { Shirt, Star } from "lucide-react";
+import AudioPlayer from "@/app/audio/AudioPlayer";
 
 type Player = {
   id: number;
@@ -354,6 +355,7 @@ export default function SquadHub() {
           </motion.div>
         )}
       </div>
+      <AudioPlayer src="/audio/mbappe.mp3" loop volume={0.3} />
     </main>
   );
 }
