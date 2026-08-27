@@ -19,7 +19,7 @@ const MANAGEMENT_MEMBERS = [
   {
     id: 2,
     name: "Manjarul Khalid",
-    role: "Captain & Head of Scouting",
+    role: "Owner & Boys Team Coach",
     image: "/manager4.jpeg",
     bio: "Commanding the team directly from the pitch while masterminding our scouting network. He uncovers top talent across the region to ensure Odyssey FC builds a relentless, championship-ready squad.",
   },
@@ -27,14 +27,14 @@ const MANAGEMENT_MEMBERS = [
   {
     id: 3,
     name: "Rakibul Hasan",
-    role: "Squad Management",
+    role: "Captain & Club Manager",
     image: "/manager61.jpeg",
     bio: "Dedicated to player development and locker room chemistry. He tracks squad fitness metrics, manages player availability, and fosters the disciplined mindset needed to secure tournament victories.",
   },
   {
     id: 4,
     name: "Mohammad Ashraful Islam",
-    role: "Club Manager",
+    role: "Squad Manager",
     image: "/manager8.jpeg",
     bio: "Supporting first-team operations by coordinating training sessions, organizing player schedules, and maintaining seamless communication between coaching staff and players. His attention to detail ensures every squad activity runs efficiently.",
   },
@@ -51,6 +51,51 @@ const MANAGEMENT_MEMBERS = [
     role: "Lead UI/UX Designer",
     image: "/manager5.png",
     bio: "Crafting the club's premium visual identity. From sleek digital interfaces to digital presentation graphics, he engineers the precise design logic that keeps Odyssey FC's brand looking elite and visually dominant.",
+  },
+];
+
+const MANAGEMENT_MEMBERS = [
+  {
+    id: 1,
+    name: "Fahmida Yasmin Biva",
+    role: "Girls Team Manager",
+    image: "/manager7.jpeg",
+    bio: "Managing the girls' team with a focus on organization, player coordination, and team development. She oversees training schedules, supports players, and ensures the squad operates smoothly both on and off the field.",
+  },
+  {
+    id: 2,
+    name: "Manjarul Khalid",
+    role: "Owner & Boys Team Coach",
+    image: "/manager4.jpeg",
+    bio: "Leading Odyssey FC both on and off the pitch. He oversees club operations, coaches the boys' team, develops tactical strategies, and identifies talented players to build a competitive and ambitious squad.",
+  },
+  {
+    id: 3,
+    name: "Rakibul Hasan",
+    role: "Captain & Club Manager",
+    image: "/manager61.jpeg",
+    bio: "Combining leadership on the pitch with club management responsibilities. He guides the team as captain, coordinates players, monitors squad readiness, and helps maintain discipline, communication, and team spirit.",
+  },
+  {
+    id: 4,
+    name: "Mohammad Ashraful Islam",
+    role: "Squad Manager",
+    image: "/manager8.jpeg",
+    bio: "Managing day-to-day squad activities and ensuring smooth coordination between players and management. He organizes schedules, supports training operations, and keeps the team prepared for every match and tournament.",
+  },
+  {
+    id: 5,
+    name: "Ifthikhar Fayeez Inaan",
+    role: "Supervisor",
+    image: "/manager91.jpeg",
+    bio: "Overseeing club activities and ensuring that team operations follow the standards set by Odyssey FC. He supervises management tasks, supports decision-making, and helps maintain discipline and efficiency across the club.",
+  },
+  {
+    id: 6,
+    name: "Sheikh Sakib",
+    role: "Lead UI/UX Designer",
+    image: "/manager5.png",
+    bio: "Designing and maintaining Odyssey FC's digital identity. He leads UI/UX design across the club's website and digital platforms, creating modern, intuitive, and consistent experiences that represent the club professionally.",
   },
 ];
 // ==========================================
