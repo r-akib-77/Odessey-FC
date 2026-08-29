@@ -8,51 +8,6 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 // ==========================================
 // 1. MANAGEMENT DATA
 // ==========================================
-const MANAGEMENT_MEMBERS = [
-  {
-    id: 1,
-    name: "Fahmida Yasmin Biva",
-    role: "Girls Team Manager",
-    image: "/manager7.jpeg",
-    bio: "Leading the women's squad with a strong focus on discipline, teamwork, and player development. She coordinates training activities, supports athlete growth, and ensures the team represents Odyssey FC with professionalism on and off the field.",
-  },
-  {
-    id: 2,
-    name: "Manjarul Khalid",
-    role: "Owner & Boys Team Coach",
-    image: "/manager4.jpeg",
-    bio: "Commanding the team directly from the pitch while masterminding our scouting network. He uncovers top talent across the region to ensure Odyssey FC builds a relentless, championship-ready squad.",
-  },
-
-  {
-    id: 3,
-    name: "Rakibul Hasan",
-    role: "Captain & Club Manager",
-    image: "/manager61.jpeg",
-    bio: "Dedicated to player development and locker room chemistry. He tracks squad fitness metrics, manages player availability, and fosters the disciplined mindset needed to secure tournament victories.",
-  },
-  {
-    id: 4,
-    name: "Mohammad Ashraful Islam",
-    role: "Squad Manager",
-    image: "/manager8.jpeg",
-    bio: "Supporting first-team operations by coordinating training sessions, organizing player schedules, and maintaining seamless communication between coaching staff and players. His attention to detail ensures every squad activity runs efficiently.",
-  },
-  {
-    id: 5,
-    name: "Ifthikhar Fayeez Inaan",
-    role: "Supervisor",
-    image: "/manager91.jpeg",
-    bio: "Providing strategic oversight across club activities while ensuring organizational standards are consistently maintained. He supervises operations, supports management decisions, and helps create a professional environment for every member of Odyssey FC.",
-  },
-  {
-    id: 6,
-    name: "Sheikh Sakib",
-    role: "Lead UI/UX Designer",
-    image: "/manager5.png",
-    bio: "Crafting the club's premium visual identity. From sleek digital interfaces to digital presentation graphics, he engineers the precise design logic that keeps Odyssey FC's brand looking elite and visually dominant.",
-  },
-];
 
 const MANAGEMENT_MEMBERS = [
   {
