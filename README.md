@@ -138,56 +138,97 @@ sequenceDiagram
 
 ## 🛠️ Tech Stack & Dependencies
 
-- **Framework:** Next.js (App Router, Server & Client Architectures)
-- **Styling:** Tailwind CSS & Tailwind Typography (`prose`)
-- **Animation Matrix:** Framer Motion (Spring Physics & Stagger Hooks)
-- **Icon Engine:** Lucide React
-- **Data:** Cloudflare D1 (`news`, `players` tables in `schema.sql`)
-- **Media:** S3-compatible object storage (AWS SDK)
-- **Auth:** JWT sessions signed with `jose`
-- **Deployment:** Cloudflare Pages via `@cloudflare/next-on-pages`
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-149ECA?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare_D1-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Cloudflare Pages](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-jose-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+
+| Layer | Technology |
+| --- | --- |
+| 🖥️ **Framework** | Next.js 16 (App Router, Server & Client Components) |
+| 🎨 **Styling** | Tailwind CSS v4 + Tailwind Typography (`prose`) |
+| 🎞️ **Animation** | Framer Motion (spring physics, stagger hooks, `AnimatePresence`) |
+| 🧩 **Icons** | Lucide React |
+| 🗄️ **Data** | Cloudflare D1 (`news`, `players` tables in `schema.sql`) |
+| 🖼️ **Media** | S3-compatible object storage (AWS SDK → Cloudflare R2) |
+| 🔐 **Auth** | JWT sessions signed with `jose` |
+| ☁️ **Deployment** | Cloudflare Pages via `@cloudflare/next-on-pages` |
 
 ```text
 src/
 ├── app/
-│   ├── page.tsx            # Club Homepage / Landing interface
-│   ├── layout.tsx          # Global Shell (Providers, Fonts, Header/Footer)
-│   ├── globals.css         # Tailwind Core & Ambient Background Glow configurations
-│   ├── not-found.tsx       # Custom 404 Fallback routing screen
+│   ├── page.tsx                  # Club Homepage / Landing interface
+│   ├── layout.tsx                # Global Shell (Providers, Fonts, Header & Footer)
+│   ├── globals.css               # Tailwind core & ambient background glow
+│   ├── not-found.tsx             # Custom 404 fallback screen
 │   │
-│   ├── news/               # Core Media Hub
-│   │   ├── page.tsx        # News grid list view with Featured banner layout
-│   │   ├── [slug]/
-│   │   │   └── page.tsx    # Mobile-responsive single article layout view
-│   │   └── admin/
-│   │       └── page.tsx    # Backoffice Admin dashboard form with live blob preview
+│   ├── news/                     # Core Media Hub
+│   │   ├── page.tsx              # News grid list view with Featured banner
+│   │   └── [slug]/
+│   │       └── page.tsx          # Mobile-responsive single article view
 │   │
-│   ├── squad-hub/          # Interactive first-team roster filter array
-│   │   └── page.tsx
+│   ├── squad-hub/                # Interactive first-team roster filters
+│   │   ├── boys/page.tsx         # Men's squad grid
+│   │   └── girls/page.tsx        # Women's squad grid
 │   │
-│   ├── admin/              # Global Admin portal controls
-│   ├── components/         # Page-specific block layouts
-│   ├── give-trials/        # Recruitment / Trials registry pipeline
-│   ├── management/         # Boardroom / Corporate structure pages
-│   ├── play-vs/            # Fixtures, Results, and Matchday tracking systems
-│   ├── privacy/            # Privacy Policy documentation
-│   └── terms/              # Terms of Service documentation
+│   ├── admin/                    # Backoffice workspace
+│   │   ├── page.tsx              # Press Release Desk (create / delete articles)
+│   │   ├── login/page.tsx        # Admin sign-in
+│   │   └── edit-odyssey-players/  # Roster editor
+│   │
+│   ├── api/                      # Edge-runtime API routes
+│   │   ├── auth/login · logout   # Session JWT in / out
+│   │   ├── news/                 # Public news feed
+│   │   ├── players/ · [id]/      # Roster data
+│   │   └── admin/news/ · [id]/ · upload/   # Protected writes + media uploads
+│   │
+│   ├── give-trials/              # Recruitment / Trials registry pipeline
+│   ├── management/               # Boardroom / Corporate structure pages
+│   ├── play-vs/                  # Fixtures, Results & Matchday tracking
+│   ├── privacy/                  # Privacy Policy documentation
+│   └── terms/                    # Terms of Service documentation
 │
-├── components/             # Shared UI components (Buttons, Cards, Inputs)
-├── lib/                    # Shared configurations and context functions
-└── dummyData.ts            # Central client-side data source of truth (News feeds, player records)
+├── components/                   # Shared UI components (Buttons, Cards, Inputs)
+├── lib/                          # Shared configurations and context helpers
+└── dummyData.ts                  # Central client-side data source of truth
 ```
 
 ---
 
 ## ⚡ Quick Start
 
+**Prerequisites:** Node.js 20+ and npm (or Bun)
+
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the portal. To build the Cloudflare Pages bundle, run `npm run pages:build`.
+Open [http://localhost:3000](http://localhost:3000) to view the portal.
+
+### 🔑 Environment
+
+Copy `.example` to `.env.local` and fill in the values:
+
+| Variable | Purpose |
+| --- | --- |
+| `ADMIN_USERNAME` · `ADMIN_PASSWORD` | Backoffice sign-in credentials |
+| `JWT_SECRET` | Signs admin session tokens |
+| `R2_S3_ENDPOINT` · `R2_ACCESS_KEY_ID` · `R2_SECRET_ACCESS_KEY` · `R2_BUCKET_NAME` · `R2_PUBLIC_URL` | Media uploads to R2 storage |
+| `D1_DATABASE_ID` | Local D1 database (dev only) |
+
+### 🧰 Scripts
+
+| Command | Action |
+| --- | --- |
+| `npm run dev` | Start the dev server |
+| `npm run build` | Production build |
+| `npm run pages:build` | Cloudflare Pages bundle via `next-on-pages` |
+| `npm run lint` | Run ESLint |
 
 ---
 
