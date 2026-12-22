@@ -188,3 +188,21 @@ npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) to view the portal. To build the Cloudflare Pages bundle, run `npm run pages:build`.
+
+---
+
+## 📬 Contact
+
+| Channel | Reach us |
+| --- | --- |
+| **Email** | [odysseyfc2026@gmail.com](mailto:odysseyfc2026@gmail.com) |
+| **GitHub** | [@r-akib-77](https://github.com/r-akib-77) |
+| **Facebook** | [Odyssey FC](https://www.facebook.com/profile.php?id=61592484153838) |
+| **Instagram** | [@\_odyssey\_fc](https://www.instagram.com/_odyssey_fc) |
+| **WhatsApp** | [+880 1676 500977](https://wa.me/8801676500977) |
+
+---
+
+## 📄 License
+
+Distributed under the [MIT License](LICENSE). © 2026 Odyssey FC.
