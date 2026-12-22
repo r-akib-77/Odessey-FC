@@ -193,13 +193,14 @@ Open [http://localhost:3000](http://localhost:3000) to view the portal. To build
 
 ## 📬 Contact
 
-| Channel | Reach us |
+**Md. Rakibul Hasan** — Full-Stack Developer & Automation Builder · Vertexora Solutions
+
+| Channel | Find me |
 | --- | --- |
-| **Email** | [odysseyfc2026@gmail.com](mailto:odysseyfc2026@gmail.com) |
+| **Email** | [rakibulhasanrakib2004@gmail.com](mailto:rakibulhasanrakib2004@gmail.com) |
+| **Portfolio** | [noobrakib.dpdns.org](https://noobrakib.dpdns.org/) |
 | **GitHub** | [@r-akib-77](https://github.com/r-akib-77) |
-| **Facebook** | [Odyssey FC](https://www.facebook.com/profile.php?id=61592484153838) |
-| **Instagram** | [@\_odyssey\_fc](https://www.instagram.com/_odyssey_fc) |
-| **WhatsApp** | [+880 1676 500977](https://wa.me/8801676500977) |
+| **Location** | Dhaka, Bangladesh |
 
 ---
 
