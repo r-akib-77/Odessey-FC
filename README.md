@@ -191,19 +191,31 @@ Open [http://localhost:3000](http://localhost:3000) to view the portal. To build
 
 ---
 
+---
+
+<div align="center">
+
 ## 📬 Contact
 
-**Md. Rakibul Hasan** — Full-Stack Developer & Automation Builder · Vertexora Solutions
+### Md. Rakibul Hasan
 
-| Channel | Find me |
-| --- | --- |
-| **Email** | [rakibulhasanrakib2004@gmail.com](mailto:rakibulhasanrakib2004@gmail.com) |
-| **Portfolio** | [noobrakib.dpdns.org](https://noobrakib.dpdns.org/) |
-| **GitHub** | [@r-akib-77](https://github.com/r-akib-77) |
-| **Location** | Dhaka, Bangladesh |
+**Full-Stack Developer & Automation Builder** · Vertexora Solutions
+
+[![Email](https://img.shields.io/badge/Email-rakibulhasanrakib2004%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rakibulhasanrakib2004@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-noobrakib.dpdns.org-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://noobrakib.dpdns.org/)
+[![GitHub](https://img.shields.io/badge/GitHub-r--akib--77-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/r-akib-77)
+![Location](https://img.shields.io/badge/Location-Dhaka%2C_Bangladesh-F59E0B?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+</div>
 
 ---
 
+<div align="center">
+
 ## 📄 License
 
-Distributed under the [MIT License](LICENSE). © 2026 Odyssey FC.
+[![MIT License](https://img.shields.io/badge/License-MIT-22C55E?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](LICENSE)
+
+Distributed under the **MIT License** · © 2026 Odyssey FC
+
+</div>
