@@ -2,6 +2,8 @@
 
 Welcome to the official frontend portal framework for **Odyssey FC**. This application delivers a premium, highly responsive dark-aesthetic user interface designed to bridge fans, players, and corporate partners. Built with cutting-edge React architectures, it provides fluid motion design alongside clean backend control panels.
 
+**Topics:** `football` · `nextjs` · `react` · `typescript` · `tailwindcss` · `framer-motion` · `cloudflare-pages` · `cloudflare-d1` · `admin-dashboard` · `sports-website` · `web-app` · `edge-runtime`
+
 ---
 
 ## 🗺️ Platform Blueprint
